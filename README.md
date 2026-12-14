@@ -1,4 +1,4 @@
-## Hi there 👋
+## GREETINGS! 👋
 
 I am an amateur game dev that had worked with multiple teams in regards on making a game/system through Python and GML
 
