@@ -16,3 +16,9 @@ I am an amateur game dev that had worked with multiple teams in regards on makin
     \  ||  /
 jgs  '.||.'
        ``
+
+
+
+
+
+
